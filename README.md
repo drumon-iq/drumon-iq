@@ -2,6 +2,6 @@
 
 ---
 
-  ## *THIS USER!!!!*  
-  ## *GOOD PRATICES FEAR HIM!!!!*  
-  ## *BUGS LOVE HIM!!!!!!!!!!*  
+  *THIS USER!!!!*  
+  *GOOD PRATICES FEAR HIM!!!!*  
+  *BUGS LOVE HIM!!!!!!!!!!*  
